@@ -17,14 +17,12 @@ Table of contents
 Go to http://sputnik.touk.pl to log into Sputnik with GitHub account:
 ![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_01_v2_login_with_github.png)
 
-
-
-Authorize Sputnik to use your GitHub account
+#### Authorize Sputnik to use your GitHub account
 --------------------------------------------
 Sputnik writes results of code analyses in GitHub, so it needs to have an access to your account.
-2_authorize_application.png
+![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_02_authorize_application.png)
 
-Check projects to be analyzed
+#### Check projects to be analyzed
 -----------------------------
 Go to http://sputnik.touk.pl/app, press Sync Repos to see list of all your GitHub repositories.
 3_sync_repos_check_projects.png
@@ -88,4 +86,3 @@ You will be also shown a summary of Sputnik analysis:
 and receive email notifications.
 When Sputnik does not detect any further violations summary looks like this:
 6_sputnik_rules_approved.png
-
