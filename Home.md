@@ -3,8 +3,6 @@
 Sputnik supports Java, Groovy and Scala projects build with Maven or Gradle.
 This tutorial shows how to configure and use Sputnik in a few short steps.
 
-Table of contents
-=================
   * [Login to Sputnik with GitHub account](#login-to-sputnik-with-github-account)
   * [Authorize Sputnik to use your GitHub account](#authorize-sputnik-to-use-your-github-account)
   * [Check projects to be analyzed](#check-projects-to-be-analyzed)
@@ -33,12 +31,12 @@ Now check all projects that you'd like to work with Sputnik
 For a selected project you can customize set of rules that will be applied in the code analysis:
 3_project_settings_v1.png
 
-Configure your Travis-CI account
+#### Configure your Travis-CI account
 --------------------------------
 Once you have configured Travis-CI account make sure the projects that have been marked in Sputnik are also selected in Travis-CI:
 4_travis_conf.png
 
-Configure Sputnik in your project
+#### Configure Sputnik in your project
 ---------------------------------
 Edit .travis.yml with shell command that starts sputnik analyses
 {code - boldem after_success i następna linijka}
