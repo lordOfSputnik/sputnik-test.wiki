@@ -10,7 +10,7 @@ This tutorial shows how to configure and use Sputnik in a few short steps.
     * [Check projects to be analyzed](#check-projects-to-be-analyzed)
   * [Configure repository settings] (#configure repository-settings)
     * [Select static analysis tools](#select-static-analysis-tools)
-    *
+    * [Generate api key](#generate-api-key)
     * [Configure your Travis-CI or CircleCI account](#configure-your-travis-ci-or-circleci-account)
   * [Configure Sputnik in your project](#configure-sputnik-in-your-project)
   * [Build Project and read Sputnik comments](#build-project-and-read-sputnik-comments)
