@@ -47,7 +47,11 @@ For a selected project you can select tools that will be applied in the code ana
 
 ### Configure CI service
 #### Travis-CI
-Make sure that the projects that have been checked in Sputnik are also selected in Travis-CI
+First, make sure the projects that have been checked in Sputnik are also selected in Travis-CI:
+![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_05_travis_repos.png)
+
+Then configure your api_key as travis environmental variable
+![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_06_travis_api_key.png)
 
 #### CircleCI
 
