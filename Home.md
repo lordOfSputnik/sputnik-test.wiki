@@ -53,7 +53,7 @@ First, make sure the projects that have been checked in Sputnik are also selecte
 Then configure the project so it is built when on pull request
 ![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_06_travis_pull_request.png)
 
-Finally take .travis.yml, paste your api_key and add the file to your project root directory
+Finally take [.travis.yml](https://raw.githubusercontent.com/TouK/sputnik-test/master/.travis.yml), paste your api_key and add the file to your project root directory
 
 #### CircleCI
 
