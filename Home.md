@@ -47,6 +47,8 @@ For a selected project you can select tools that will be applied in the code ana
 
 ### Configure CI service
 #### Travis-CI
+Make sure that the projects that have been checked in Sputnik are also selected in Travis-CI
+
 #### CircleCI
 
 #### Configure your Travis-CI account
