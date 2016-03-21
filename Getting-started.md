@@ -1,5 +1,3 @@
-## Getting started ##
-
 Sputnik supports Java, Groovy and Scala projects build with Maven or Gradle.
 This tutorial shows how to configure and use Sputnik in a few short steps.
 
