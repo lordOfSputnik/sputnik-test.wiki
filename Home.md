@@ -14,10 +14,6 @@ This tutorial shows how to configure and use Sputnik in a few short steps.
   * [Configure CI service](#configure-ci-service)
     * [Travis-CI](#travis-ci)
     * [CircleCI](#circleci)
-  * [Configure CI service](#configure-ci-service)
-    * [Travis-CI](#travis-ci)
-    * [CircleCI](#circleci)
-
     * [Configure your Travis-CI or CircleCI account](#configure-your-travis-ci-or-circleci-account)
   * [Configure Sputnik in your project](#configure-sputnik-in-your-project)
   * [Build Project and read Sputnik comments](#build-project-and-read-sputnik-comments)
