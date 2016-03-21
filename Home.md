@@ -23,13 +23,13 @@ Sputnik writes results of code analyses in GitHub, so it needs to have an access
 #### Check projects to be analyzed
 -----------------------------
 Go to http://sputnik.touk.pl/app, press Sync Repos to see list of all your GitHub repositories.
-3_sync_repos_check_projects.png
+![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_03_1_sync_repos.png)
 
 Now check all projects that you'd like to work with Sputnik
-3_sync_repos_check_projects_marked.png
+![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_03_2_mark_repos.png)
 
 For a selected project you can customize set of rules that will be applied in the code analysis:
-3_project_settings_v1.png
+![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_03_3a_project_settings.png)
 
 #### Configure your Travis-CI account
 --------------------------------
