@@ -3,13 +3,17 @@
 Sputnik supports Java, Groovy and Scala projects build with Maven or Gradle.
 This tutorial shows how to configure and use Sputnik in a few short steps.
 
-  * [Login to Sputnik with GitHub account](#login-to-sputnik-with-github-account)
-  * [Authorize Sputnik to use your GitHub account](#authorize-sputnik-to-use-your-github-account)
-  * [Detect GitHub repositories in Sputnik](#detect-github-repositories-in-sputnik)
+  * [Configure Sputnik with GitHub account](#configure-sputnik-with-github-account)
+    * [Login to Sputnik with GitHub account](#login-to-sputnik-with-github-account)
+    * [Authorize Sputnik to use your GitHub account](#authorize-sputnik-to-use-your-github-account)
+    * [Detect GitHub repositories in Sputnik](#detect-github-repositories-in-sputnik)
   * [Check projects to be analyzed](#check-projects-to-be-analyzed)
+  * [Select static analysis tools](#select-static-analysis-tools)
   * [Configure your Travis-CI or CircleCI account](#configure-your-travis-ci-or-circleci-account)
   * [Configure Sputnik in your project](#configure-sputnik-in-your-project)
   * [Build Project and read Sputnik comments](#build-project-and-read-sputnik-comments)
+
+### Configure Sputnik with GitHub account
 
 #### Login to Sputnik with GitHub account
 ------------------------------------
