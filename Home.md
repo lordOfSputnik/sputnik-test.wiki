@@ -7,9 +7,10 @@ This tutorial shows how to configure and use Sputnik in a few short steps.
     * [Login to Sputnik with GitHub account](#login-to-sputnik-with-github-account)
     * [Authorize Sputnik to use your GitHub account](#authorize-sputnik-to-use-your-github-account)
     * [Detect GitHub repositories](#detect-github-repositories)
-  * [Check projects to be analyzed](#check-projects-to-be-analyzed)
-  * [Select static analysis tools](#select-static-analysis-tools)
-  * [Configure your Travis-CI or CircleCI account](#configure-your-travis-ci-or-circleci-account)
+    * [Check projects to be analyzed](#check-projects-to-be-analyzed)
+  * [Configure repository settings] (#configure repository-settings)
+    * [Select static analysis tools](#select-static-analysis-tools)
+    * [Configure your Travis-CI or CircleCI account](#configure-your-travis-ci-or-circleci-account)
   * [Configure Sputnik in your project](#configure-sputnik-in-your-project)
   * [Build Project and read Sputnik comments](#build-project-and-read-sputnik-comments)
 
@@ -36,6 +37,8 @@ Go to http://sputnik.touk.pl/app, press Sync Repos to see list of all your GitHu
 Now check all projects that you'd like to use Sputnik
 ![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_03_2_mark_repos.png)
 
+### Configure repository settings
+---------------------------------
 For a selected project you can customize set of rules that will be applied in the code analysis:
 ![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_03_3a_project_settings.png)
 
