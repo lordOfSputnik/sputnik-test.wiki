@@ -11,7 +11,7 @@ This tutorial shows how to configure and use Sputnik in a few short steps.
   * [Configure repository settings] (#configure repository-settings)
     * [Select static analysis tools](#select-static-analysis-tools)
     * [Generate api key](#generate-api-key)
-  * [Configure repository settings] (#configure repository-settings)
+  * [Configure CI service](#configure-ci-service)
     * [Select static analysis tools](#select-static-analysis-tools)
     * [Generate api key](#generate-api-key)
   * [Configure CI service](#configure-ci-service)
