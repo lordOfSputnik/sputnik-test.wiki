@@ -13,7 +13,7 @@ This tutorial shows how to configure and use Sputnik in a few short steps.
     * [Generate api key](#generate-api-key)
   * [Configure CI service](#configure-ci-service)
     * [Travis-CI](#travis-ci)
-    * [Generate api key](#generate-api-key)
+    * [CircleCI](#circleci)
   * [Configure CI service](#configure-ci-service)
     * [Travis-CI](#travis-ci)
     * [CircleCI](#circleci)
