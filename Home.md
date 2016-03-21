@@ -50,8 +50,10 @@ For a selected project you can select tools that will be applied in the code ana
 First, make sure the projects that have been checked in Sputnik are also selected in Travis-CI:
 ![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_05_travis_repos.png)
 
-Then configure your api_key as travis environmental variable
-![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_06_travis_api_key.png)
+Then configure the project so it is built when on pull request
+![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_06_travis_pull_request.png)
+
+Finally take .travis.yml, paste your api_key and add the file to your project root directory
 
 #### CircleCI
 
