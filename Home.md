@@ -5,6 +5,7 @@ This tutorial shows how to configure and use Sputnik in a few short steps.
 
   * [Login to Sputnik with GitHub account](#login-to-sputnik-with-github-account)
   * [Authorize Sputnik to use your GitHub account](#authorize-sputnik-to-use-your-github-account)
+  * [Detect GitHub repositories in Sputnik](#detect-github-repositories-in-sputnik)
   * [Check projects to be analyzed](#check-projects-to-be-analyzed)
   * [Configure your Travis-CI or CircleCI account](#configure-your-travis-ci-or-circleci-account)
   * [Configure Sputnik in your project](#configure-sputnik-in-your-project)
@@ -17,15 +18,17 @@ Go to http://sputnik.touk.pl to log into Sputnik with GitHub account:
 
 #### Authorize Sputnik to use your GitHub account
 --------------------------------------------
-Sputnik writes results of code analyses in GitHub, so it needs to have an access to your account.
+Sputnik reports of code analyses in GitHub, so it needs to have an access to your GitHub account.
 ![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_02_authorize_application.png)
 
-#### Check projects to be analyzed
------------------------------
+
+#### Detect GitHub repositories
 Go to http://sputnik.touk.pl/app, press Sync Repos to see list of all your GitHub repositories.
 ![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_03_1_sync_repos.png)
 
-Now check all projects that you'd like to work with Sputnik
+#### Check projects to be analyzed
+----------------------------------
+Now check all projects that you'd like to use Sputnik
 ![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_03_2_mark_repos.png)
 
 For a selected project you can customize set of rules that will be applied in the code analysis:
