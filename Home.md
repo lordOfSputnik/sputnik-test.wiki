@@ -67,44 +67,6 @@ Add api_key environment variable in CircleCI project settings (Tweaks --> Enviro
 
 Finally add [circle.yml](https://raw.githubusercontent.com/TouK/sputnik-test/master/circle.yml), replace your to your project root directory
 
-
-#### Configure Sputnik in your project
-Edit .travis.yml with shell command that starts sputnik analyses
-{code - boldem after_success i następna linijka}
-language: java
-jdk:
-- oraclejdk8
-after_success:
-- bash <(curl -s https://raw.githubusercontent.com/TouK/sputnik/saas/sputnik-ci.sh)
-{code}
-Podpis: .travis.yml
-Fill GitHub username as connector.project and GitHub repository name as connector.repository in sputnik.properties
-{code - boldem wartości properties connector.project i connector.repo}
-project.build.tool=gradle
-connector.type=saas
-connector.host=sputnik.touk.pl
-connector.path=/
-connector.port=80
-connector.username=
-connector.password=
-connector.useHttps=false
-connector.project=lordOfSputnik
-connector.repository=sputnik-test
-checkstyle.enabled=true
-checkstyle.configurationFile=checkstyle.xml
-checkstyle.propertiesFile=
-pmd.enabled=false
-pmd.ruleSets=rulesets/java/android.xml,rulesets/java/basic.xml
-findbugs.enabled=true
-findbugs.includeFilter=
-findbugs.excludeFilter=
-codenarc.enabled=true
-codenarc.ruleSets=
-codenarc.excludes=**/*.java
-{code}
-Podpis: sputnik.properties
-Add checkstyle.xml
-
 Build Project and read Sputnik comments
 ---------------------------------------
 On every pull-request Sputnik initiates analyses of code that has been changed since the previous build.
