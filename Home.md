@@ -17,28 +17,23 @@ This tutorial shows how to configure and use Sputnik in a few short steps.
 ### Configure Sputnik with GitHub account
 
 #### Login to Sputnik with GitHub account
-------------------------------------
 Go to http://sputnik.touk.pl to log into Sputnik with GitHub account:
 ![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_01_v2_login_with_github.png)
 
 #### Authorize Sputnik to use your GitHub account
---------------------------------------------
 Sputnik reports of code analyses in GitHub, so it needs to have an access to your GitHub account.
 ![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_02_authorize_application.png)
 
 
 #### Detect GitHub repositories
-----------------------------------
 Go to http://sputnik.touk.pl/app, press Sync Repos to see list of all your GitHub repositories.
 ![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_03_1_sync_repos.png)
 
 #### Check projects to be analyzed
-----------------------------------
 Now check all projects that you'd like to use Sputnik
 ![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_03_2_mark_repos.png)
 
 ### Configure repository settings
----------------------------------
 For a selected project you can customize set of rules that will be applied in the code analysis:
 ![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_03_3a_project_settings.png)
 
@@ -46,12 +41,10 @@ For a selected project you can customize set of rules that will be applied in th
 ![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_04_create_api_key.png)
 
 #### Configure your Travis-CI account
---------------------------------
 Once you have configured Travis-CI account make sure the projects that have been marked in Sputnik are also selected in Travis-CI:
 4_travis_conf.png
 
 #### Configure Sputnik in your project
----------------------------------
 Edit .travis.yml with shell command that starts sputnik analyses
 {code - boldem after_success i następna linijka}
 language: java
