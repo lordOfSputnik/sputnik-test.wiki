@@ -71,4 +71,4 @@ You will be also shown a summary of Sputnik analysis:
 6_sputnik_rules_violated_summary.png
 and receive email notifications.
 When Sputnik does not detect any further violations summary looks like this:
-6_sputnik_rules_approved.png
+![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_github_report_test_ok.png)
