@@ -11,7 +11,7 @@ This tutorial shows how to configure and use Sputnik in a few short steps.
   * [Configure CI service](#configure-ci-service)
     * [Travis-CI](#travis-ci)
     * [CircleCI](#circleci)
-  * [Build Project and read Sputnik comments](#build-project-and-read-sputnik-comments)
+  * [Build Project and read Sputnik report](#build-project-and-read-sputnik-report)
 
 ### Configure Sputnik with GitHub account
 
@@ -62,7 +62,7 @@ Add api_key environment variable in CircleCI project settings (Tweaks --> Enviro
 
 Finally add [circle.yml](https://raw.githubusercontent.com/TouK/sputnik-test/master/circle.yml) to your project root directory.
 
-Build Project and read Sputnik comments
+Build Project and read Sputnik report
 ---------------------------------------
 On every pull-request Sputnik initiates analyses of code that has been changed since the previous build.
 If any Sputnik rule - i.e. Checkstyle, PMD, FindBugs, Scalastyle, Code narc or JSLint - is violated you should expect to see comments in GitHub:
