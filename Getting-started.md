@@ -61,7 +61,7 @@ Enable **Permissive building of fork pull requests** in CircleCI project setting
 Add api_key environment variable in CircleCI project settings (Tweaks --> Environment Variables)
 ![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_09_circleci_api_key.png)
 
-Finally add [circle.yml](https://raw.githubusercontent.com/TouK/sputnik-test/master/circle.yml), replace your to your project root directory
+Finally add [circle.yml](https://raw.githubusercontent.com/TouK/sputnik-test/master/circle.yml) to your project root directory.
 
 Build Project and read Sputnik comments
 ---------------------------------------
