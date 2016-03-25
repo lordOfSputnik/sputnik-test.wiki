@@ -17,8 +17,6 @@ This tutorial shows how to configure and use Sputnik in a few short steps.
 
 #### Login to Sputnik with GitHub account
 Go to http://sputnik.touk.pl to log into Sputnik with GitHub account:
-![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_01_v2_login_with_github.png)
-
 ![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik-10.png)
 
 #### Authorize Sputnik to use your GitHub account
