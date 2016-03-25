@@ -21,8 +21,6 @@ Go to http://sputnik.touk.pl to log into Sputnik with GitHub account:
 
 #### Authorize Sputnik to use your GitHub account
 Sputnik reports of code analyses in GitHub, so it needs to have an access to your GitHub account.
-![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_02_authorize_application.png)
-
 ![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik-20.png)
 
 #### Detect GitHub repositories
